@@ -1,0 +1,4 @@
+interface:
+  display_name: 圣诞礼物
+  short_description: 用零至十张照片、音乐和祝福，生成可亲启的离线圣诞礼物 HTML。
+  default_prompt: 帮我制作一份圣诞礼物，用我提供的素材和温暖自然的祝福；没有照片就制作纯祝福版。

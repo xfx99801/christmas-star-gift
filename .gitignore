@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.pyc
+
+# 用户私人素材与生成结果（不要提交到公共仓库）
+gift-settings.json
+my-gift.html
+Christmas_Star_2026*.html
